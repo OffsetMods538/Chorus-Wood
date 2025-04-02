@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "chorus-wood",
+	"version": "${modVersion}",
+	"name": "Chorus Wood",
+	"description": "Adds purple chorus wood crafted from chorus",
+	"authors": [
+		"OffsetMonkey538"
+	],
+	"contact": {
+		"sources": "git@github.com:OffsetMods538/Chorus-Wood",
+		"issues": "git@github.com:OffsetMods538/Chorus-Wood/issues",
+		"homepage": "https://modrinth.com/mod/chorus-wood"
+	},
+	"license": "MIT",
+	"icon": "assets/chorus-wood/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-datagen": [
+			"top.offsetmonkey538.choruswood.datagen.ChorusWoodDatagen"
+		],
+		"main": [
+			"top.offsetmonkey538.choruswood.ChorusWood"
+		],
+		"client": [
+			"top.offsetmonkey538.choruswood.ChorusWoodClient"
+		]
+	},
+	"mixins": [
+		"chorus-wood.mixins.json",
+		{
+			"config": "chorus-wood.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"accessWidener": "chorus-wood.accesswidener",
+	"depends": {
+		"fabric-api": "*",
+		"monkeylib538": ">=${monkeylib538_version}",
+		"minecraft": "${supportedMinecraftVersions}"
+	}
+}
